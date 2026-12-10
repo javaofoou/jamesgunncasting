@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>James Gunn Casting</title>
+<meta name="claude:search" content="jamesgunncasting is a simple casting marketplace, similar to Backstage. Actors and directors browse open casting calls, apply, or post a role. The homepage has a full-screen looping background video and a floating WhatsApp chat button. Dark cinematic look with a red on-air accent.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#16181f;
+  --panel:#1f222b;--line:#323643;--text:#f2efe9;--mute:#a7a8b3;--accent:#ff4a3d;--accent-ink:#1a0805;--wa:#25d366;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#16181f}}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.55 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.nav{position:absolute;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:20px 22px;max-width:1080px;margin:0 auto}
+.logo{font:800 22px "Bricolage Grotesque",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px var(--accent);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.nav a.link{font-weight:600;text-decoration:none;margin-left:22px;font-size:15px}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero video,.hero .fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3}
+.fallback{background:radial-gradient(60% 50% at 20% 30%,#5a2a3a 0,transparent 70%),radial-gradient(50% 60% at 80% 60%,#1f3c5c 0,transparent 70%),#14161d;animation:drift 18s ease-in-out infinite alternate;background-size:140% 140%}
+@keyframes drift{to{background-position:100% 100%}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,var(--bg) 4%,rgba(22,24,31,.55) 45%,rgba(22,24,31,.35))}
+.hero .wrap{padding-bottom:150px;width:100%}
+.hero h1{font-size:clamp(46px,9vw,112px);font-weight:800;letter-spacing:-.03em;max-width:11ch}
+.hero p{font-size:clamp(18px,2.2vw,22px);max-width:34em;color:#e4e1da;margin:22px 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 16px "Instrument Sans",sans-serif;padding:14px 24px;border-radius:999px;text-decoration:none;background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:transparent;color:var(--text);border:1.5px solid rgba(255,255,255,.55)}
+section{padding:84px 0}
+h2{font-size:clamp(32px,5vw,52px);font-weight:800;letter-spacing:-.02em}
+.sub{color:var(--mute);max-width:38em;margin:12px 0 0}
+.tabs{display:flex;gap:8px;margin:32px 0 18px;flex-wrap:wrap}
+.tab{font:600 15px "Instrument Sans",sans-serif;padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);background:none;color:var(--text);cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.calls{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.call{display:grid;grid-template-columns:1fr auto;gap:6px 20px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.call h3{font-size:24px;font-weight:500}
+.call .meta{color:var(--mute);font-size:15px;grid-column:1}
+.call button{grid-row:1/3;grid-column:2}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--panel);margin-right:8px;color:var(--text)}
+.note{color:var(--mute);font-size:14px;margin-top:14px}
+.forms{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:780px){.forms{grid-template-columns:1fr}.call{grid-template-columns:1fr}.call button{grid-row:auto;grid-column:1;justify-self:start;margin-top:8px}}
+form{background:var(--panel);padding:28px;border-radius:14px}
+form h3{font-size:28px;margin-bottom:6px}
+label{display:block;font-weight:600;font-size:14px;margin:16px 0 6px}
+input,select,textarea{width:100%;font:400 16px "Instrument Sans",sans-serif;padding:12px 14px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--text)}
+textarea{min-height:90px;resize:vertical}
+form .btn{margin-top:22px;width:100%}
+.done{display:none;margin-top:16px;color:var(--text);background:var(--bg);padding:12px 14px;border-radius:8px;border-left:4px solid var(--accent)}
+footer{padding:36px 0 120px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+.wa{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:20;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 22px rgba(0,0,0,.45);transition:transform .15s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:34px;height:34px;fill:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#top"><i></i>Jamesgunncasting</a>
+  <nav><a class="link" href="#calls">Casting calls</a><a class="link" href="#join">Join</a></nav>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="fallback" aria-hidden="true"></div>
+  <video id="bg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <div class="wrap">
+    <h1>Get cast. Get found.</h1>
+    <p>Browse open casting calls for actors and directors, apply in a minute, or post a role and hear from talent directly.</p>
+    <div class="btns"><a class="btn" href="#calls">See open calls</a><a class="btn ghost" href="#join">Join as talent</a></div>
+  </div>
+</div>
+
+<section id="calls"><div class="wrap">
+  <h2>Jamesgunncasting</h2>
+  <p class="sub">New roles from productions looking for actors and directors.</p>
+  <div class="tabs" role="group" aria-label="Filter calls">
+    <button class="tab" data-f="all" aria-pressed="true">All</button>
+    <button class="tab" data-f="Actor" aria-pressed="false">Actors</button>
+    <button class="tab" data-f="Director" aria-pressed="false">Directors</button>
+  </div>
+  <ul class="calls" id="list"></ul>
+  <p class="note">Listings above are samples. Replace them in the <code>CALLS</code> list at the bottom of this file.</p>
+</div></section>
+
+<section id="join" style="padding-top:0"><div class="wrap">
+  <h2>Join or post a call</h2>
+  <p class="sub">Submitting a form opens WhatsApp with your details filled in, ready to send.</p>
+  <div class="forms" style="margin-top:32px">
+    <form id="talent">
+      <h3>I’m talent</h3>
+      <label for="t1">Full name</label><input id="t1" name="Name" required>
+      <label for="t2">I am a</label>
+      <select id="t2" name="Role"><option>Actor</option><option>Director</option></select>
+      <label for="t3">City</label><input id="t3" name="City" required>
+      <label for="t4">Reel or portfolio link</label><input id="t4" name="Link" type="url" placeholder="https://">
+      <button class="btn" type="submit">Send my profile</button>
+      <div class="done" role="status">WhatsApp opened with your profile. Press send there to finish.</div>
+    </form>
+    <form id="post">
+      <h3>I’m casting</h3>
+      <label for="p1">Production title</label><input id="p1" name="Production" required>
+      <label for="p2">Looking for</label>
+      <select id="p2" name="Looking for"><option>Actor</option><option>Director</option></select>
+      <label for="p3">Location and dates</label><input id="p3" name="Location and dates" required>
+      <label for="p4">Role description</label><textarea id="p4" name="Description" required></textarea>
+      <button class="btn" type="submit">Post this call</button>
+      <div class="done" role="status">WhatsApp opened with your casting call. Press send there to finish.</div>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© Slatecall. Never pay to be cast. Real casting calls don’t ask actors for money.</div></footer>
+
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.003 3C9.38 3 4 8.38 4 15c0 2.35.68 4.55 1.86 6.4L4 29l7.76-1.82A11.95 11.95 0 0 0 16 27c6.62 0 12-5.38 12-12S22.62 3 16.003 3Zm0 21.8c-1.9 0-3.67-.55-5.16-1.5l-.37-.22-4.6 1.08 1.1-4.48-.24-.38A9.76 9.76 0 0 1 6.2 15c0-5.42 4.4-9.8 9.8-9.8 5.4 0 9.8 4.38 9.8 9.8s-4.4 9.8-9.8 9.8Zm5.4-7.34c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.08 4.5.7.3 1.26.48 1.7.62.72.23 1.37.2 1.88.12.57-.08 1.75-.72 2-1.4.24-.7.24-1.3.17-1.4-.07-.12-.27-.2-.57-.35Z"/></svg>
+</a>
+
+<script>
+// ---- Edit these ----
+const VIDEO_URL = "https://res.cloudinary.com/dxp2nia6s/video/upload/v1796908447/8089122-hd_1366_720_25fps_gugp4j.mp4";            // e.g. "hero.mp4" – upload a short MP4 next to this file on your host
+const WHATSAPP = "13864100915";  // +1 (386) 410-0915
+const CALLS = [
+  {role:"Actor", title:"Lead – Maya, late 20s", meta:"Feature drama · Atlanta, GA · Shoots March 2027", pay:"Paid"},
+  {role:"Director", title:"Director for 12-minute short film", meta:"Thriller · Remote prep, shoot in Miami · January 2027", pay:"Stipend"},
+  {role:"Actor", title:"Background and featured extras", meta:"Commercial · Los Angeles, CA · One day", pay:"Paid"},
+  {role:"Director", title:"Episodic director, 4 episodes", meta:"Web series · London, UK · Spring 2027", pay:"Paid"}
+];
+// --------------------
+const wa = t => "https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(t);
+document.getElementById("wa").href = wa("Hi Slatecall, I have a question about casting.");
+
+const v = document.getElementById("bg");
+if (VIDEO_URL) { v.src = VIDEO_URL; v.play().catch(()=>{}); } else { v.remove(); }
+
+const list = document.getElementById("list");
+function render(f){
+  list.innerHTML = "";
+  CALLS.filter(c => f==="all" || c.role===f).forEach(c=>{
+    const li = document.createElement("li"); li.className="call";
+    li.innerHTML = '<h3></h3><div class="meta"><span class="tag"></span><span class="m"></span></div><button class="btn" type="button">Apply</button>';
+    li.querySelector("h3").textContent = c.title;
+    li.querySelector(".tag").textContent = c.role + " · " + c.pay;
+    li.querySelector(".m").textContent = c.meta;
+    li.querySelector("button").onclick = () => window.open(wa("Hi, I’d like to apply for: " + c.title + " (" + c.meta + ")"), "_blank", "noopener");
+    list.appendChild(li);
+  });
+}
+render("all");
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-pressed", x===b));
+  render(b.dataset.f);
+});
+
+function hook(id, head){
+  const f = document.getElementById(id);
+  f.addEventListener("submit", e => {
+    e.preventDefault();
+    const lines = [head];
+    new FormData(f).forEach((val,k) => { if (val) lines.push(k + ": " + val); });
+    window.open(wa(lines.join("\n")), "_blank", "noopener");
+    f.querySelector(".done").style.display = "block";
+  });
+}
+hook("talent", "New talent profile");
+hook("post", "New casting call");
+</script>
+</body>
+</html>
