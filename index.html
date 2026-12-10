@@ -20,10 +20,10 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 header.nav{position:absolute;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:20px 22px;max-width:1080px;margin:0 auto}
-.logo{font:800 22px "Bricolage Grotesque",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo{font:700 22px "Bricolage Grotesque",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
 .logo i{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px var(--accent);animation:pulse 2.4s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.35}}
-.nav a.link{font-weight:600;text-decoration:none;margin-left:22px;font-size:15px}
+.nav a.link{font-weight:600;text-decoration:none;margin-left:20px;font-size:12px}
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
 .hero video,.hero .fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3}
 .fallback{background:radial-gradient(60% 50% at 20% 30%,#5a2a3a 0,transparent 70%),radial-gradient(50% 60% at 80% 60%,#1f3c5c 0,transparent 70%),#14161d;animation:drift 18s ease-in-out infinite alternate;background-size:140% 140%}
@@ -121,7 +121,7 @@ footer{padding:36px 0 120px;border-top:1px solid var(--line);color:var(--mute);f
 </div></section>
 </main>
 
-<footer><div class="wrap">© Slatecall. Never pay to be cast. Real casting calls don’t ask actors for money.</div></footer>
+<footer><div class="wrap">© Jamesgunncasting. Never pay to be cast. Real casting calls don’t ask actors for money.</div></footer>
 
 <a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
   <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.003 3C9.38 3 4 8.38 4 15c0 2.35.68 4.55 1.86 6.4L4 29l7.76-1.82A11.95 11.95 0 0 0 16 27c6.62 0 12-5.38 12-12S22.62 3 16.003 3Zm0 21.8c-1.9 0-3.67-.55-5.16-1.5l-.37-.22-4.6 1.08 1.1-4.48-.24-.38A9.76 9.76 0 0 1 6.2 15c0-5.42 4.4-9.8 9.8-9.8 5.4 0 9.8 4.38 9.8 9.8s-4.4 9.8-9.8 9.8Zm5.4-7.34c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.08 4.5.7.3 1.26.48 1.7.62.72.23 1.37.2 1.88.12.57-.08 1.75-.72 2-1.4.24-.7.24-1.3.17-1.4-.07-.12-.27-.2-.57-.35Z"/></svg>
@@ -139,7 +139,7 @@ const CALLS = [
 ];
 // --------------------
 const wa = t => "https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(t);
-document.getElementById("wa").href = wa("Hi Slatecall, I have a question about casting.");
+document.getElementById("wa").href = wa("Hi Jamesgunncasting, I have a question about casting.");
 
 const v = document.getElementById("bg");
 if (VIDEO_URL) { v.src = VIDEO_URL; v.play().catch(()=>{}); } else { v.remove(); }
